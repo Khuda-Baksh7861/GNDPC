@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Location Tracker</h1>
+            <p>Track your current location with permission</p>
+        </header>
+
+        <main>
+            <div class="location-display">
+                <div class="status-section">
+                    <h2>Location Status</h2>
+                    <div id="status" class="status">Click "Get Location" to start tracking</div>
+                </div>
+
+                <div class="coordinates-section">
+                    <h2>Current Coordinates</h2>
+                    <div class="coordinate-item">
+                        <label>Latitude:</label>
+                        <span id="latitude">--</span>
+                    </div>
+                    <div class="coordinate-item">
+                        <label>Longitude:</label>
+                        <span id="longitude">--</span>
+                    </div>
+                    <div class="coordinate-item">
+                        <label>Accuracy:</label>
+                        <span id="accuracy">--</span>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <button id="getLocationBtn" class="btn-primary">Get Location</button>
+                    <button id="watchLocationBtn" class="btn-secondary">Watch Location</button>
+                    <button id="stopWatchBtn" class="btn-secondary" disabled>Stop Watching</button>
+                </div>
+            </div>
+
+            <div class="map-placeholder">
+                <h2>Map View</h2>
+                <div id="mapContainer" class="map-container">
+                    <p>Map integration would go here (requires external API like Google Maps or OpenStreetMap)</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Location Tracker. Built with HTML5 Geolocation API.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
